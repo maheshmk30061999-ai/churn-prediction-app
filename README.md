@@ -4,6 +4,29 @@
 
 A machine learning application built with Python and Streamlit to estimate the probability of customer churn using tenure and billing information. The project demonstrates how a classification model can be integrated into an interactive interface to support customer retention analysis.
 
+## 🚀 Live Application
+
+[Launch Customer Churn Prediction App](https://churn-prediction-app-gyhqspl9ep3cmuqtggb9bk.streamlit.app)
+
+## 📸 Application Preview
+
+<!-- Upload churn_prediction_output.webp to the repository root, then uncomment the following line to display the screenshot.
+![Customer Churn Prediction App](churn_prediction_output.webp)
+-->
+
+## 📊 Sample Prediction
+
+| Input / Output | Value |
+| --- | --- |
+| Customer tenure | 12 months |
+| Monthly charges | ₹50 |
+| Total charges | ₹7,000 |
+| Predicted churn probability | 72.99% |
+| Classification | Customer will churn |
+| Risk level | High risk |
+
+This is an illustrative application output, not a model accuracy score. The sample billing values are illustrative and have not been validated for consistency.
+
 ## Business Objective
 
 Identify customers who may be at risk of leaving so that retention teams can prioritize further investigation.

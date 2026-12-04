@@ -10,9 +10,7 @@ A machine learning application built with Python and Streamlit to estimate the p
 
 ## 📸 Application Preview
 
-<!-- Upload churn_prediction_output.webp to the repository root, then uncomment the following line to display the screenshot.
-![Customer Churn Prediction App](churn_prediction_output.webp)
--->
+![Customer Churn Prediction App](Screenshot%202026-12-04%20125008.png)
 
 ## 📊 Sample Prediction
 

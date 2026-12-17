@@ -25,6 +25,25 @@ A machine learning application built with Python and Streamlit to estimate the p
 
 This is an illustrative application output, not a model accuracy score. The sample billing values are illustrative and have not been validated for consistency.
 
+## Customer behavior evidence
+
+![Observed churn prevalence by contract type](churn_insights.png)
+
+The original training-course dataset contains 7,043 customers (1,869 labelled churn, 5,174 not churn), with 11 missing/non-numeric TotalCharges entries. Month-to-month churn prevalence was 42.7%, versus 11.3% for one-year and 2.8% for two-year contracts. These are associations, not causal effects.
+
+## Independent model benchmark
+
+An independently rerun benchmark uses tenure, MonthlyCharges and TotalCharges, a stratified 80/20 split (1,409 hold-out rows), median imputation fitted on training data, scaling for logistic regression, and random seed 42. It **does not identify or replace the deployed model.pkl**.
+
+| Model | Threshold | Accuracy | Precision | Recall | F1 | ROC-AUC |
+|---|---:|---:|---:|---:|---:|---:|
+| Logistic regression | 0.50 | 0.7722 | 0.6015 | 0.4198 | 0.4945 | 0.8104 |
+| Logistic regression | 0.55 | 0.7850 | 0.6636 | 0.3850 | 0.4873 | 0.8104 |
+| Random forest | 0.50 | 0.7537 | 0.5452 | 0.4358 | 0.4844 | 0.7587 |
+| Random forest | 0.55 | 0.7559 | 0.5595 | 0.3770 | 0.4505 | 0.7587 |
+
+The higher cutoff improves precision for logistic regression but misses more churners. Retention costs and validation should guide threshold selection. Reproduce with `pip install pandas matplotlib scikit-learn` then `python evaluate_baseline.py customer_churn.csv` using the original course dataset. See [benchmark code](evaluate_baseline.py).
+
 ## Business Objective
 
 Identify customers who may be at risk of leaving so that retention teams can prioritize further investigation.

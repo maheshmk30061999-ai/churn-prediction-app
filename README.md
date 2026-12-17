@@ -25,6 +25,10 @@ A machine learning application built with Python and Streamlit to estimate the p
 
 This is an illustrative application output, not a model accuracy score. The sample billing values are illustrative and have not been validated for consistency.
 
+## Runtime verification — 17 Dec 2026
+
+The hosted app accepted a synthetic customer with tenure 12 months, monthly charges ₹50 and total charges ₹600. Clicking Predict returned “Customer will stay” and displayed 54.66% probability, consistent with the documented 0.55 threshold. This is a functional smoke test, not validation of predictive accuracy.
+
 ## Customer behavior evidence
 
 ![Observed churn prevalence by contract type](churn_insights.png)
